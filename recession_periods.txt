@@ -1,0 +1,56 @@
+Industry-Specific Recession Windows in China (for SQL filtering):
+
+Business Development:
+- 2020-01-01 to 2020-06-30
+- 2024-10-01 to 2025-06-30
+
+Sales Development:
+- 2024-10-01 to 2025-06-30
+
+Customer Success:
+- 2020-01-01 to 2020-03-31
+- 2022-10-01 to 2025-03-31
+
+Product Development:
+- 2020-01-01 to 2020-06-30
+- 2022-10-01 to 2025-06-30
+
+Data:
+- 2020-01-01 to 2020-03-31
+- 2023-10-01 to 2025-06-30
+
+Human Resources:
+- 2020-01-01 to 2020-03-31
+- 2022-10-01 to 2025-06-30
+
+Operations:
+- 2020-01-01 to 2020-03-31
+- 2022-04-01 to 2025-06-30
+
+Support:
+- 2020-01-01 to 2020-03-31
+- 2022-10-01 to 2025-06-30
+
+Finance:
+- 2020-01-01 to 2020-03-31
+- 2023-10-01 to 2025-06-30
+
+Use these date ranges to filter employees whose hire date falls within the recession period of their department.
+
+Data-Intensive Roles Reference (Exclude generic titles like Analyst or Specialist)
+
+The following job titles are known to involve significant data analysis, reporting, or quantitative decision-making responsibilities. Focus on the core role name, not generic suffixes.
+
+Included Roles:
+
+- Data: Builds predictive models, performs statistical analysis, and extracts insights from large datasets.
+- BI: Designs and implements business intelligence dashboards and reporting pipelines.
+- CRM: Oversees customer data systems, segmentation strategies, and engagement metrics.
+- Revenue: Monitors pricing models, revenue performance, and profitability metrics.
+- Strategy: Drives strategic planning using data-driven scenario modeling and competitive analysis.
+- Research: Conducts structured research using statistical and data tools.
+- Workforce: Manages staffing models, performance metrics, and HR analytics.
+- Risk: Assesses exposure using historical data and predictive simulations.
+
+Note:
+Focus on the core job function indicated by the title.
